@@ -1,0 +1,11 @@
+{
+    "title": "CSS Animations & Transitions",
+    "description": "Create smooth animations and transitions using CSS keyframes and transition properties.",
+    "content": "CSS animations bring your websites to life with smooth, performant animations that enhance user experience without JavaScript.",
+    "tags": ["css", "animations", "transitions", "keyframes"],
+    "createdAt": "2024-01-20",
+    "updatedAt": "2024-01-20",
+    "html": "<div class=\"animated-box\">Hover me!</div>",
+    "css": "<style>.animated-box { transition: transform 0.3s ease; } .animated-box:hover { transform: scale(1.1); }</style>"
+}
+

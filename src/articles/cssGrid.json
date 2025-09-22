@@ -1,0 +1,11 @@
+{
+    "title": "CSS Grid Layout Mastery",
+    "description": "Learn how to create complex layouts with CSS Grid, including responsive design patterns and advanced techniques.",
+    "content": "CSS Grid is a powerful two-dimensional layout system that allows you to create complex layouts with ease. Unlike Flexbox, which is one-dimensional, Grid can handle both rows and columns simultaneously.",
+    "tags": ["css", "grid", "layout", "responsive"],
+    "createdAt": "2024-01-15",
+    "updatedAt": "2024-01-15",
+    "html": "<div class=\"grid-container\"><div class=\"item\">1</div><div class=\"item\">2</div><div class=\"item\">3</div></div>",
+    "css": "<style>.grid-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }</style>"
+}
+

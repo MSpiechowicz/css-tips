@@ -1,0 +1,11 @@
+{
+    "title": "Flexbox Fundamentals",
+    "description": "Master the basics of CSS Flexbox for creating flexible and responsive layouts.",
+    "content": "Flexbox is a one-dimensional layout method for laying out items in rows or columns. It's perfect for distributing space and aligning content.",
+    "tags": ["css", "flexbox", "layout", "basics"],
+    "createdAt": "2024-01-10",
+    "updatedAt": "2024-01-10",
+    "html": "<div class=\"flex-container\"><div class=\"flex-item\">Item 1</div><div class=\"flex-item\">Item 2</div></div>",
+    "css": "<style>.flex-container { display: flex; justify-content: center; align-items: center; }</style>"
+}
+

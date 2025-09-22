@@ -1,0 +1,10 @@
+{
+    "title": "Hello World",
+    "description": "This is a test article",
+    "content": "This is a test article",
+    "tags": ["test", "article"],
+    "createdAt": "2021-01-01",
+    "updatedAt": "2021-01-01",
+    "html": "<h1>Hello World</h1>",
+    "css": "<style>h1 { color: red; }</style>"
+}

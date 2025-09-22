@@ -1,0 +1,11 @@
+{
+    "title": "Responsive Design Patterns",
+    "description": "Build websites that work perfectly on all devices using responsive design techniques.",
+    "content": "Responsive design ensures your website looks great on desktop, tablet, and mobile devices using flexible layouts and media queries.",
+    "tags": ["css", "responsive", "mobile", "media-queries"],
+    "createdAt": "2024-01-25",
+    "updatedAt": "2024-01-25",
+    "html": "<div class=\"responsive-container\">Responsive content</div>",
+    "css": "<style>@media (max-width: 768px) { .responsive-container { font-size: 14px; } }</style>"
+}
+
