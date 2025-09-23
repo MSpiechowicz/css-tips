@@ -1,6 +1,6 @@
 <script lang="ts">
-	import magnifyingGlass from "../assets/magnifying-glass.svg";
-	import websiteStore from "../stores/website.svelte";
+  import magnifyingGlass from "../assets/magnifying-glass.svg";
+  import websiteStore from "../stores/website.svelte";
 
   let searchQuery = $derived(websiteStore.searchQuery);
 </script>
@@ -8,7 +8,14 @@
 <div class="app-search">
   <div class="search-container">
     <img src={magnifyingGlass} alt="Search" class="search-icon" />
-    <input id="search-input" type="text" placeholder="Search" bind:value={searchQuery} class="search-input" />
+    <input
+      id="search-input"
+      type="text"
+      autocomplete="off"
+      placeholder="Search"
+      bind:value={searchQuery}
+      class="search-input"
+    />
   </div>
 
   <div class="search-buttons">
@@ -21,7 +28,7 @@
   .search-container {
     display: flex;
     align-items: center;
-    min-height: 50px;
+    min-height: 54px;
     width: 100%;
     max-width: 600px;
     padding: 0 16px;
@@ -37,28 +44,13 @@
 
   .search-container:focus-within {
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.25); /* subtle glow */
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.25);
     /*transform: translateY(-1px); */
   }
 
-  .search-container input {
-    flex: 1;
-    border: none;
-    outline: none;
-    padding: 0.5rem 0.75rem;
-    font-size: 1rem;
-    background-color: transparent;
-    color: var(--secondary-color);
-  }
-
-  .search-container input::placeholder {
-    color: var(--secondary-color);
-    opacity: 0.4;
-  }
-
   .search-icon {
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
     margin-left: 0.5rem;
   }
 
@@ -69,10 +61,15 @@
     outline: none;
     padding: 0 10px;
     background-color: transparent;
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 500;
-    color: #333;
+    color: var(--secondary-color);
     resize: none;
+  }
+
+  .search-input::placeholder {
+    color: var(--secondary-color);
+    opacity: 0.4;
   }
 
   .search-buttons {
