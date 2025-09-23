@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemap location (update this when you have a sitemap)
+# Sitemap: https://yourdomain.com/sitemap.xml
+
+# Disallow crawling of build artifacts and development files
+Disallow: /node_modules/
+Disallow: /dist/
+Disallow: /.git/
+Disallow: /src/
+
+# Allow crawling of public assets
+Allow: /assets/
+Allow: /*.css
+Allow: /*.js
+Allow: /*.svg
+Allow: /*.webp
