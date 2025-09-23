@@ -8,18 +8,18 @@
 
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background-color: #e2cba1;
+  background-color: #e3c388;
   min-height: 100vh;
 
-  --primary-color: #1e3a8a;
-  --primary-color-hover: #1e40af;
-  --primary-color-active: #1d4ed8;
-  --primary-color-focus: #1e3a8a;
+  --primary-color:#374151;
+  --primary-color-hover: #475569;
+  --primary-color-active: #1f2937;
+  --primary-color-focus: #3b4759;
 
-  --secondary-color: #374151;
-  --secondary-color-hover: #4b5563;
-  --secondary-color-active: #111827;
-  --secondary-color-focus: #374151;
+  --secondary-color: #74451A;
+  --secondary-color-hover: #8B5424;
+  --secondary-color-active: #5A3614;
+  --secondary-color-focus: #74451A;
 }
 
 body,

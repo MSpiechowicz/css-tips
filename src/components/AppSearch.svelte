@@ -1,6 +1,6 @@
 <script lang="ts">
-  import magnifyingGlass from "../assets/magnifying-glass.svg";
-  import websiteStore from "../stores/website.svelte";
+	import magnifyingGlass from "../assets/magnifying-glass.svg";
+	import websiteStore from "../stores/website.svelte";
 
   let searchQuery = $derived(websiteStore.searchQuery);
 </script>
@@ -26,9 +26,9 @@
     max-width: 600px;
     padding: 0 16px;
     background-color: #ffffff;
-    border: 1px solid #e5e7eb;
+    border: 1px solid var(--secondary-color);
     border-radius: 9999px;
-    box-shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.08);
+    box-shadow: 0px 2px 6px 0px rgba(116, 69, 26, 0.15);
     transition:
       box-shadow 0.2s ease,
       border-color 0.2s ease,
@@ -38,7 +38,7 @@
   .search-container:focus-within {
     border-color: var(--primary-color);
     box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.25); /* subtle glow */
-    transform: translateY(-1px); /* tiny lift effect */
+    /*transform: translateY(-1px); */
   }
 
   .search-container input {
@@ -48,11 +48,12 @@
     padding: 0.5rem 0.75rem;
     font-size: 1rem;
     background-color: transparent;
-    color: var(--secondary-color); /* secondary text color */
+    color: var(--secondary-color);
   }
 
   .search-container input::placeholder {
-    color: #9ca3af;
+    color: var(--secondary-color);
+    opacity: 0.4;
   }
 
   .search-icon {
