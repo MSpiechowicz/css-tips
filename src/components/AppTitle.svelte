@@ -18,7 +18,7 @@
     align-items: center;
     justify-content: center;
 
-    @media (max-width: 768px) {
+    @media (max-width: 512px) {
       flex-direction: column;
       gap: 0;
     }
@@ -28,18 +28,18 @@
     font-family: "Pacifico", cursive;
     font-size: 4.5rem;
     color: var(--primary-color);
+
+    @media (max-width: 512px) {
+      font-size: 3.5rem;
+    }
   }
 
   .logo:last-child {
     color: var(--secondary-color);
-
-    @media (max-width: 768px) {
-      margin-top: -2.5rem;
-    }
   }
 
   .app-image {
-    width: 120px;
+    width: 90px;
     height: auto;
   }
 
@@ -49,9 +49,9 @@
     flex-direction: row;
     align-items: flex-end;
     justify-content: center;
-    margin-bottom: 2rem;
+    margin-bottom: 2.5rem;
 
-    @media (max-width: 768px) {
+    @media (max-width: 512px) {
       align-items: center;
     }
   }
