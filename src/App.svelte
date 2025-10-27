@@ -2,12 +2,21 @@
   import AppFooter from "./components/AppFooter.svelte";
   import AppSearch from "./components/AppSearch.svelte";
   import AppTitle from "./components/AppTitle.svelte";
+  import AppArticle from "./components/AppArticle.svelte";
+  import websiteStore from "./stores/website.svelte";
+  import { WEBSITE_PAGES } from "./constants/website";
+
+  const currentPage = $derived(websiteStore.currentPage);
 </script>
 
 <div class="app-container">
   <main class="app-main">
     <AppTitle />
-    <AppSearch />
+    {#if currentPage === WEBSITE_PAGES.HOME}
+      <AppSearch />
+    {:else if currentPage === WEBSITE_PAGES.ARTICLES}
+      <AppArticle />
+    {/if}
   </main>
   <AppFooter />
 </div>

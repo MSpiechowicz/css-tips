@@ -1,0 +1,10 @@
+{
+    "title": "Container Query",
+    "description": "Learn how to use Container Query to create responsive layouts.",
+    "content": "Container Query is a new CSS feature that allows you to create responsive layouts based on the size of the container.",
+    "tags": ["css", "container", "query"],
+    "createdAt": "2024-01-25",
+    "updatedAt": "2024-01-25",
+    "html": "<div class=\"container-query-container\"><div class=\"container-query-item\">Item 1</div><div class=\"container-query-item\">Item 2</div><div class=\"container-query-item\">Item 3</div></div>",
+    "css": "<style>.container-query-container { display: flex; flex-direction: column; gap: 1rem; }</style><style>.container-query-item { background-color: #f0f0f0; padding: 1rem; border-radius: 0.5rem; }</style><style>@container (min-width: 300px) { .container-query-item { background-color: #000; color: #fff; } }</style>"
+}
